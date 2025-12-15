@@ -1,0 +1,4 @@
+# Required Python libraries
+
+matplotlib
+colorama
